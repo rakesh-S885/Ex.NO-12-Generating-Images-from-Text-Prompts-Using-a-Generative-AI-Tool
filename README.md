@@ -1,3 +1,7 @@
+# NAME: RAKESH.S
+# REG N0: 212225080044
+
+
 # Ex.NO-12-Generating-Images-from-Text-Prompts-Using-a-Generative-AI-Tool
 ## AIM
 To understand how text-to-image generative AI works, and to generate and refine sample images from text prompts using a free AI image-generation tool.
@@ -30,8 +34,13 @@ The screen below shows a sample text-to-image generator, with the prompt entered
 <img width="520" height="384" alt="image" src="https://github.com/user-attachments/assets/78871ae6-6967-46e3-bf4e-ce8c2fc79581" />
 ## OUTPUT
 A set of AI-generated images produced from a written prompt, refined across two to three prompt iterations, with the final chosen image saved for use in the report.
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/40f71dbe-4ebc-4581-b082-8580bc8ca8e5" />
+
 ## RESULT
 Thus, text-to-image generative AI was successfully explored by writing, testing, and refining prompts, and a final AI-generated image was produced and saved.
 ## CONCLUSION
 In conclusion, text-to-image generative AI shows how descriptive language can be directly converted into visual content, and that prompt wording — subject, style, and detail — has a major effect on the result. This makes prompt refinement, not technical skill, the key ability needed to use such tools effectively and responsibly.
+
+
+
 
